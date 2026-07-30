@@ -159,15 +159,6 @@ or
 Press **F5** in Visual Studio.
 
 ---
-
-# 💻 Default Login
-
-| Username | Password |
-|----------|----------|
-| admin | 12345 |
-
----
-
 # 📸 Screenshots
 
 Add screenshots here.
